@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Cumpleaños, Mamá</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://twemoji.maxcdn.com/v/latest/twemoji.min.js" crossorigin="anonymous"></script>
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(135deg, #fceff9, #ffe5ec);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+      color: #333;
+      padding: 2rem;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      color: #c2185b;
+      margin-bottom: 1rem;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    p {
+      font-size: 1.4rem;
+      max-width: 700px;
+      margin: 0 20px;
+      line-height: 1.6;
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    .heart {
+      font-size: 2rem;
+      margin: 1rem 0;
+      animation: heartbeat 1.5s infinite;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.2);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .letter-btn {
+      background-color: #ff80ab;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      font-size: 1.1rem;
+      color: white;
+      border-radius: 25px;
+      cursor: pointer;
+      margin-top: 1.5rem;
+      transition: background-color 0.3s;
+    }
+
+    .letter-btn:hover {
+      background-color: #ff4081;
+    }
+
+    .letter {
+  display: none;
+  margin-top: 2rem;
+  max-width: 800px;
+  background-color: #fff;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 24px,
+    #d3cfcf 25px
+  );
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-size: 1.2rem;
+  line-height: 1.8;
+  animation: fadeIn 1s ease-in-out;
+  position: relative;
+}
+
+
+    .collage-placeholder {
+      margin-top: 3rem;
+      max-width: 800px;
+      width: 100%;
+      padding: 2rem;
+      border: 2px dashed #ccc;
+      border-radius: 15px;
+      color: #999;
+      font-size: 1rem;
+    }
+
+    .collage-placeholder img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+
+    footer {
+      margin-top: 3rem;
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    /* 🔧 Ajusta el tamaño de los emojis Twemoji SVG */
+    img.emoji {
+      height: 1.2em;
+      width: 1.2em;
+      vertical-align: -0.2em;
+    }
+  </style>
+</head>
+<body>
+  <h1>Feliz Cumpleaños, Mamá</h1>
+  <div class="heart">❤️</div>
+  <p>
+    Hoy es tu cumpleaños mamita querida. Gracias por tu amor incondicional, por tu fortaleza y todo lo que haces por mí cada día. Te mereces todo lo bonito del mundo. 
+  </p>
+
+  <button class="letter-btn" onclick="document.querySelector('.letter').style.display='block'; this.style.display='none';">
+    Leer mi carta para ti 💌
+  </button>
+
+  <div class="letter">
+    <h2>Querida Mamá,</h2>
+    <p>
+        Quería en esta breve carta agradecerte con todo mi corazón por cada pequeño y gran gesto que has tenido conmigo a lo largo de mi vida. Gracias por haberme llevado y recogido cada día del jardín, por sentarte a mi lado con paciencia cuando las tareas se volvían difíciles, por cuidarme con tus cremas y tus manos llenas de amor, por enseñarme hábitos que hoy me definen, por estar a mi lado en cada entrenamiento, examen y campeonato.
+        <br>
+        Gracias por los domingos de papas fritas y los lunes de porotos, que sabían a hogar. Gracias por levantarme cada mañana, incluso cuando me cuesta abrir los ojos y enfrentar el día. Por darme ánimos cuando flaqueo, por tu apoyo incondicional en cada paso que doy, por tu presencia constante, silenciosa a veces, pero siempre firme. Gracias, simplemente, por ser mi madre.
+        <br>
+        Te agradezco infinitamente todo lo que has hecho, haces y harás por mí. Eres mi ejemplo, mi inspiración, mi ancla y mi impulso. Una mujer hermosa y fuerte, que ha sabido levantarse una y otra vez frente a las batallas de la vida. Te admiro profundamente, mamá. Aspiro a llegar lejos, no por ambición, sino porque quiero verte a ti, a mi papá y al Chelito felices, tranquilos, orgullosos.
+        <br>
+        Deseo con todo mi ser que, el día de mañana, si tú o papá necesitan algo, yo tenga la capacidad y los medios para retribuirles aunque sea una parte de todo ese amor inmenso que me han dado. Quiero estar con ustedes, acompañarlos con la misma entrega y ternura con la que ustedes siempre han estado conmigo.
+        <br>
+    </p>
+    <p>Con todo mi amor,<br>Francisco 💖</p>
+  </div>
+
+  <div class="collage-placeholder">
+    <img src="foto.jpeg" height="450" alt="">
+</div>
+
+  <footer>
+    Hecho con amor por tu hijo, Francisco 💌
+  </footer>
+
+  <script>
+    // Reemplaza los emojis con Twemoji (y les agrega la clase emoji)
+    twemoji.parse(document.body, {
+      folder: 'svg',
+      ext: '.svg',
+      className: 'emoji'
+    });
+  </script>
+</body>
+</html>
